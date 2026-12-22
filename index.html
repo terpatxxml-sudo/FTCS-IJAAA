@@ -41,6 +41,22 @@ footer{text-align:center;padding:22px;color:#9584a5;font-size:12px}
 .slider-wrap{width:100%;overflow:hidden}
 .card-slider{display:flex;gap:16px;overflow-x:auto;padding:10px 20px 20px;scroll-snap-type:x mandatory}
 .card-slider .card{min-width:240px;max-width:240px;flex:0 0 auto}
+nav{
+  display:flex !important;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  padding:12px 8px;
+}
+nav a{
+  display:inline-block;
+  padding:8px 14px;
+  border:1px solid #7137a0;
+  border-radius:12px;
+  background:rgba(22,16,43,0.7);
+  white-space:nowrap;
+}
 </style>
 </head>
 <script>
@@ -65,7 +81,12 @@ console.log("%cJangan main-main di sini!", "color:#ff4444;font-size:18px;");
  <div class="slogan">ANDA SOPAN KAMI SEGAN</div>
  <div class="tagline">#ABANG ABANGAN FTCS</div>
  <div class="neon-line"></div>
-<a href="#produk">Katalog Produk</a><a href="#status">Status Pesanan</a><a href="#kontak">Hubungi Admin</a><a href="#saluran">Saluran</a>
+<nav>
+<a href="#produk">Katalog</a>
+<a href="#status">Status</a>
+<a href="#kontak">Admin</a>
+<a href="#saluran">Saluran</a>
+</nav>
 </header>
 <main>
  <section id="produk">
